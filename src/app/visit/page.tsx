@@ -4,7 +4,7 @@ import { VisitForm } from "@/components/Forms";
 import PageHead from "@/components/PageHead";
 import Phone from "@/components/Phone";
 import Star from "@/components/Star";
-import { church, places, radio, weekly } from "@/lib/site";
+import { church, feeding, places, radio, weekly } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Plan a Visit",
@@ -61,6 +61,14 @@ export default function Visit() {
                 </div>
               </div>
             ))}
+            <div className="grid gap-1 border-b border-navy/10 bg-green px-6 py-6 text-white sm:grid-cols-[10rem_12rem_1fr] sm:items-center sm:gap-6 sm:px-8">
+              <p className="font-display text-lg font-bold uppercase tracking-[0.16em] text-gold-bright">Wednesday</p>
+              <p className="display text-5xl">12 noon</p>
+              <div>
+                <p className="font-display text-2xl font-bold uppercase">{feeding.name}</p>
+                <p className="text-white/80">Every Wednesday, and the 1st & 3rd Saturday of each month</p>
+              </div>
+            </div>
             <div className="grid gap-1 bg-navy-deep px-6 py-6 text-white sm:grid-cols-[10rem_12rem_1fr] sm:items-center sm:gap-6 sm:px-8">
               <p className="font-display text-lg font-bold uppercase tracking-[0.16em] text-gold-bright">Sunday</p>
               <p className="display text-5xl">8:00 am</p>
@@ -84,7 +92,7 @@ export default function Visit() {
               </div>
               <div className="p-7 sm:p-9">
                 <p className="flex items-center gap-2 font-display text-sm font-bold uppercase tracking-[0.18em] text-gold-bright">
-                  <Star className="h-4 w-4" /> All services are held here
+                  <Star className="h-4 w-4" /> Our fellowship hall · all services
                 </p>
                 <h3 className="display mt-3 text-4xl">{places.flc.name}</h3>
                 <p className="mt-2 text-xl">
@@ -101,10 +109,14 @@ export default function Visit() {
                 <Image src="/photos/church-golden.webp" alt="The brick Eastern Star Baptist Church on Howard Street" fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" />
               </div>
               <div className="p-7 sm:p-9">
-                <p className="font-display text-sm font-bold uppercase tracking-[0.18em] text-red">Annex building</p>
+                <p className="font-display text-sm font-bold uppercase tracking-[0.18em] text-red">Rented to {places.annex.tenant}</p>
                 <h3 className="display mt-3 text-4xl text-navy-deep">The church on Howard Street</h3>
                 <p className="mt-2 text-xl">
                   {places.annex.street}, {church.city}, {church.stateCode} {church.zip}
+                </p>
+                <p className="mt-3 text-ink/70">
+                  Eastern Star’s brick church, now home to {places.annex.tenant}. Looking for Eastern Star’s services? Head
+                  to the fellowship hall on 24th Street.
                 </p>
                 <a href={places.annex.mapsUrl} className="btn btn-line mt-6" rel="noopener">
                   Directions

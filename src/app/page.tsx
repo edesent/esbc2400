@@ -51,7 +51,7 @@ export default function Home() {
             We want to see <span className="text-gold-bright">you</span> at the Star!
           </h1>
           <p className="rise on-photo mt-6 max-w-2xl text-lg text-white/90 sm:text-xl" style={{ animationDelay: "0.2s" }}>
-            {church.name}. Sunday worship at 11 am in the Family Life Center, {places.flc.street}. Come as you are.
+            {church.name}. Sunday worship at 11 am in our fellowship hall, {places.flc.street}. Come as you are.
           </p>
           <div className="rise mt-8 flex flex-wrap gap-3" style={{ animationDelay: "0.3s" }}>
             <Link href="/visit#plan" className="btn btn-red">
@@ -197,8 +197,9 @@ export default function Home() {
               Look for the <span className="text-gold-bright">gold stars</span>
             </h2>
             <p className="mt-6 max-w-lg text-lg text-white/90">
-              All services are held in the {places.flc.name}, the green building with the gold stars at{" "}
-              <strong>{places.flc.street}</strong>. The brick church at {places.annex.street} is our annex building.
+              We worship in our fellowship hall, the {places.flc.name}: the green building with the gold stars at{" "}
+              <strong>{places.flc.street}</strong>. The brick church at {places.annex.street} is rented to{" "}
+              {places.annex.tenant}.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a href={places.flc.mapsUrl} className="btn btn-gold" rel="noopener">
@@ -382,12 +383,12 @@ export default function Home() {
       {/* ───────── Closing ───────── */}
       <section className="relative isolate overflow-hidden text-white">
         <Image
-          src="/photos/church-golden.webp"
-          alt="Eastern Star Baptist Church on Howard Street in the evening sun"
+          src="/photos/flc-sign.webp"
+          alt="The Dr. Alex J. Moses Sr. Family Life Center, our fellowship hall, with its gold stars"
           fill
           sizes="100vw"
           className="-z-10 object-cover"
-          style={{ objectPosition: "50% 55%" }}
+          style={{ objectPosition: "50% 30%" }}
         />
         <div className="absolute inset-0 -z-10 bg-gradient-to-t from-night via-night/60 to-night/20" />
         <div className="wrap flex min-h-[80vh] flex-col justify-end py-20 sm:py-28">

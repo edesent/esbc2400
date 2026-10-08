@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { church, nav, places, radio, weekly, yearsOfService } from "@/lib/site";
+import { church, feeding, nav, places, radio, weekly, yearsOfService } from "@/lib/site";
 import Phone from "./Phone";
 import Star from "./Star";
 
@@ -28,6 +28,11 @@ export default function Footer() {
               </li>
             ))}
             <li>
+              <span className="font-semibold text-white">{feeding.name}</span>
+              <br />
+              {feeding.short}
+            </li>
+            <li>
               <span className="font-semibold text-white">On the radio</span>
               <br />
               {`${radio.time} · 104.7 FM & 1350 AM`}
@@ -44,7 +49,9 @@ export default function Footer() {
             <br />
             {church.city}, {church.stateCode} {church.zip}
           </address>
-          <p className="mt-3 text-sm text-white/60">Annex: {places.annex.street}</p>
+          <p className="mt-3 text-sm text-white/60">
+            Our brick church at {places.annex.street} is rented to {places.annex.tenant}.
+          </p>
           <p className="mt-4">
             <Phone className="font-display text-2xl font-bold tracking-wide text-gold-bright hover:underline" />
           </p>

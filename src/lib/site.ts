@@ -29,20 +29,24 @@ export const church = {
   cashTag: "$2400Howardst",
 };
 
-/** Where things happen. All services are now held in the Family Life Center. */
+/**
+ * Where things happen. We worship in our fellowship hall, the Family Life Center.
+ * The brick church on Howard Street is rented to No More Limits Christian Church.
+ */
 export const places = {
   flc: {
     name: "Dr. Alex J. Moses Sr. Family Life Center",
     street: "824 S. 24th Street",
-    note: "All services are held in this building",
+    note: "Our fellowship hall. All our services are held here",
     geo: { lat: 38.246574, lng: -85.792334 },
     mapsUrl: "https://www.google.com/maps/search/?api=1&query=824+S+24th+St,+Louisville,+KY+40211",
     embed: "https://maps.google.com/maps?q=824+S+24th+St,+Louisville,+KY+40211&z=16&output=embed",
   },
   annex: {
-    name: "Annex Building",
+    name: "The church on Howard Street",
     street: "2400 Howard Street",
-    note: "The brick church on Howard Street, now the annex building",
+    note: "Rented to No More Limits Christian Church",
+    tenant: "No More Limits Christian Church",
     mapsUrl: "https://www.google.com/maps/search/?api=1&query=2400+Howard+St,+Louisville,+KY+40211",
   },
 };
@@ -83,6 +87,13 @@ export const weekly: Gathering[] = [
   { name: "Bible Study", day: "Wednesday", time: "6:00 pm", note: "Fellowship meal at 5:30", weekday: 3 },
   { name: "Prayer Service", day: "Thursday", time: "6:30 pm", note: "Thursday night prayer", weekday: 4 },
 ];
+
+/** Feeding the homeless. Every Wednesday at noon, and the 1st and 3rd Saturday of the month. */
+export const feeding = {
+  name: "Feeding the Homeless",
+  when: "Wednesdays at 12 noon · 1st & 3rd Saturdays",
+  short: "Wed 12 noon · 1st & 3rd Sat",
+};
 
 /** Sundays at 8 am on the radio. */
 export const radio = {
@@ -160,7 +171,7 @@ export const story = [
   {
     year: "The Family Life Center",
     title: "A house big enough for everyone",
-    body: "The Dr. Alex J. Moses Sr. Family Life Center on 24th Street holds up to 465 people. Today every service is held there, and the hall is opened to the community for weddings, repasts, banquets and conferences.",
+    body: "The Dr. Alex J. Moses Sr. Family Life Center on 24th Street holds up to 465 people. It is our fellowship hall: today we worship there, and the hall is opened to the community for weddings, repasts, banquets and conferences.",
   },
   {
     year: "2026",
@@ -192,9 +203,9 @@ export const ministries = [
     alt: "Men of the church singing together with microphones",
   },
   {
-    name: "Outreach",
-    when: "Throughout the year",
-    body: "Feeding the homeless and our neighbors, and putting together hygiene kits: toothpaste, soap, deodorant, washcloths.",
+    name: "Feeding the Homeless",
+    when: "Wednesdays 12 noon · 1st & 3rd Saturdays",
+    body: "We feed the homeless every Wednesday at noon and on the 1st and 3rd Saturday of each month, and put together hygiene kits: toothpaste, soap, deodorant, washcloths.",
     photo: "/photos/outreach-line.webp",
     alt: "Church volunteers serving food to families at an outreach",
   },

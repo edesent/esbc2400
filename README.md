@@ -4,7 +4,8 @@ Website for Eastern Star Missionary Baptist Church (also "Eastern Star Baptist C
 "We Want To See YOU, At The STAR!!" · "If we strive together, we will arrive together."
 
 - Services are held in the **Dr. Alex J. Moses Sr. Family Life Center, 824 S. 24th Street, Louisville, KY 40211**.
-- The brick church at **2400 Howard Street** is the annex building.
+- Worship is in their fellowship hall (the Family Life Center). The brick church at **2400 Howard Street** is rented to **No More Limits Christian Church**.
+- They feed the homeless every Wednesday at 12 noon and on the 1st and 3rd Saturday of each month (`feeding` in `src/lib/site.ts`).
 
 Their old site was a Wix site at esbc2400.org. The domain expired on 2026-08-14 and was in its redemption period by 2026-09-26. Everything here was rebuilt from the Internet Archive copies of that site, plus their YouTube channel and a 2022 issue of *The Star* newsletter.
 

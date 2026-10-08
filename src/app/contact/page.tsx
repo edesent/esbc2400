@@ -42,9 +42,11 @@ export default function Contact() {
               </address>
             </div>
             <div>
-              <p className="eyebrow text-red">Annex</p>
+              <p className="eyebrow text-red">The church on Howard Street</p>
               <p className="mt-2 text-lg">
                 {places.annex.street}, {church.city}, {church.stateCode} {church.zip}
+                <br />
+                <span className="text-ink/65">Rented to {places.annex.tenant}</span>
               </p>
             </div>
             <div>
