@@ -8,9 +8,9 @@ const dots = [
   [58, 70, 1], [12, 82, 0.8], [40, 84, 0.7], [64, 58, 0.6], [3, 34, 0.7], [49, 6, 0.9],
 ];
 
-export default function EasternStar({ className = "" }: { className?: string }) {
+export default function EasternStar({ className = "", withStar = true }: { className?: string; withStar?: boolean }) {
   return (
-    <svg viewBox="0 0 100 100" preserveAspectRatio="xMaxYMin slice" className={className} aria-hidden>
+    <svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice" className={className} aria-hidden>
       <defs>
         <radialGradient id="es-halo" cx="0.5" cy="0.5" r="0.5">
           <stop offset="0" stopColor="#fff6d8" stopOpacity="0.95" />
@@ -35,11 +35,37 @@ export default function EasternStar({ className = "" }: { className?: string }) 
           style={{ animationDelay: `${(n * 0.37) % 3.2}s` }}
         />
       ))}
+      {withStar && (
+        <g className="east-star">
+          <circle cx="80" cy="22" r="16" fill="url(#es-halo)" className="halo" />
+          {/* long cross-shaped rays */}
+          <path d="M80 6 L80.5 21.5 L80 38 L79.5 21.5 Z" fill="#fff6d8" opacity="0.9" />
+          <path d="M66 22 L79.5 22.4 L94 22 L79.5 21.6 Z" fill="#fff6d8" opacity="0.8" />
+          <path
+            fill="#fff"
+            d="M80 16.2l1.55 3.45 3.75.38-2.8 2.52.78 3.69L80 24.35l-3.28 1.9.78-3.69-2.8-2.52 3.75-.38L80 16.2z"
+          />
+        </g>
+      )}
+    </svg>
+  );
+}
+
+/** The star on its own, for placing beside the year count. */
+export function RisingStar({ className = "" }: { className?: string }) {
+  return (
+    <svg viewBox="62 4 36 36" className={className} aria-hidden>
+      <defs>
+        <radialGradient id="rs-halo" cx="0.5" cy="0.5" r="0.5">
+          <stop offset="0" stopColor="#fff6d8" stopOpacity="0.95" />
+          <stop offset="0.25" stopColor="#f7c04f" stopOpacity="0.55" />
+          <stop offset="1" stopColor="#f7c04f" stopOpacity="0" />
+        </radialGradient>
+      </defs>
       <g className="east-star">
-        <circle cx="80" cy="22" r="16" fill="url(#es-halo)" className="halo" />
-        {/* long cross-shaped rays */}
+        <circle cx="80" cy="22" r="16" fill="url(#rs-halo)" className="halo" />
         <path d="M80 6 L80.5 21.5 L80 38 L79.5 21.5 Z" fill="#fff6d8" opacity="0.9" />
-        <path d="M66 22 L79.5 22.4 L94 22 L79.5 21.6 Z" fill="#fff6d8" opacity="0.8" />
+        <path d="M64 22 L79.5 22.4 L96 22 L79.5 21.6 Z" fill="#fff6d8" opacity="0.8" />
         <path
           fill="#fff"
           d="M80 16.2l1.55 3.45 3.75.38-2.8 2.52.78 3.69L80 24.35l-3.28 1.9.78-3.69-2.8-2.52 3.75-.38L80 16.2z"

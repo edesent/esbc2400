@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import CountUp from "@/components/CountUp";
-import EasternStar from "@/components/EasternStar";
+import EasternStar, { RisingStar } from "@/components/EasternStar";
 import HeroRotator from "@/components/HeroRotator";
 import RadioDial from "@/components/RadioDial";
 import Star from "@/components/Star";
@@ -90,7 +90,7 @@ export default function Home() {
       {/* ───────── The eastern star ───────── */}
       <section className="relative isolate overflow-hidden bg-night text-white">
         <div className="absolute inset-0 -z-10" data-reveal>
-          <EasternStar className="h-full w-full" />
+          <EasternStar className="h-full w-full" withStar={false} />
         </div>
         <div className="wrap grid min-h-[86vh] items-center gap-12 py-24 lg:grid-cols-[1.25fr_1fr]">
           <div>
@@ -106,6 +106,7 @@ export default function Home() {
             </p>
           </div>
           <div className="lg:justify-self-end" data-reveal="3">
+            <RisingStar className="-mb-6 h-40 w-40 sm:h-52 sm:w-52 lg:-ml-6" />
             <p className="display text-[clamp(8rem,24vw,17rem)] leading-[0.8] text-gold-bright">
               <CountUp to={years} />
             </p>
