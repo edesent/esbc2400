@@ -7,7 +7,7 @@
 export const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://esbc2400.dfd.llc";
 
 /** Anything not on the church's own domain is a preview and stays out of search. */
-export const isDemo = !/(^|\.)esbc2400\.org$/.test(new URL(siteUrl).hostname);
+export const isDemo = !/(^|\.)easternstarmissionarybaptist\.org$/.test(new URL(siteUrl).hostname);
 
 export const church = {
   name: "Eastern Star Missionary Baptist Church",
