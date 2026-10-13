@@ -90,7 +90,17 @@ export default function Footer() {
             <Star className="h-3.5 w-3.5 text-gold-bright" />
             {yearsOfService()} years in Louisville · Since {church.founded}
           </p>
-          <p>© {new Date().getFullYear()} {church.name}</p>
+          <p>
+            © {new Date().getFullYear()} {church.name} ·{" "}
+            <a
+              href="https://elijahdesent.com/churches"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-white hover:underline"
+            >
+              Church website development by Elijah Desent
+            </a>
+          </p>
         </div>
       </div>
     </footer>
